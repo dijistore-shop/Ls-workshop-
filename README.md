@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <script>
-window.location.href = "https://your-website.com";
+window.location.href = "https://dijistore-shop.github.io/digistore/";
 </script>
 </head>
 <body>
