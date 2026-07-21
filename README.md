@@ -1,1 +1,12 @@
-# Ls-workshop-
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<script>
+window.location.href = "https://your-website.com";
+</script>
+</head>
+<body>
+Redirecting...
+</body>
+</html>
